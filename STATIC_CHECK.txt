@@ -1,0 +1,9 @@
+Python AST syntax check: PASS
+PASS CWRU/CWRU_3HP_to_0HP_preprocessing.py
+PASS CWRU/CWRU_3HP_to_0HP_training.py
+PASS HUST/HUST_30L2_to_20L3_preprocessing.py
+PASS HUST/HUST_30L2_to_20L3_training.py
+PASS PU/PU_N15F04_to_N09F10_preprocessing.py
+PASS PU/PU_N15F04_to_N09F10_training.py
+
+No end-to-end execution on original datasets/GPU was performed in this packaging environment.
