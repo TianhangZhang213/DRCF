@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw datasets
+data/
+PU1504_0910/
+3HP/
+0HP/
+*.mat
+
+# Generated datasets and experimental results
+processed_datasets*/
+results*/
+record_chunks/
+target_test_labels/
+logs/
+
+# Model weights and feature caches
+*.pth
+*.pt
+*.ckpt
+*.joblib
+*.npy
+*.npz
+
+# Private environment files
+.env
+.env.*
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
